@@ -1,0 +1,83 @@
+#if you stay and work hard, continue storyline
+import sys
+inventory= "Items:"
+alienslave1 = 2
+if alienslave1 == 2:
+   print("Smart, but kind of lame.")
+   print("You stay and work for the alien. You start to gain his trust and work your way up to 2nd in command! You now have access to his spaceship.")
+become_theif= int(input("You now have 2 choices. 1. You can either steal his spaceship or 2. continue to stay and work for him."))
+if become_theif == 2:
+   sys.exit("The police find out about the sketchy alien's business. You are arrested and sentenced to life in prison!")
+elif become_theif == 1:
+   print("You steal the spaceship but you don't know how to fly it. What do you do?")
+else: 
+   sys.exit("THAT IS NOT AN OPTION YOU STINKY STUPID WORM")
+find_manual= int(input("You're in the spaceship and see lot's of storage compartments. Do you want to 1. look around or 2. try to fly the ship on your own"))
+if find_manual == 2:
+   sys.exit("You decide to wing it. You come across an asteroid field and crash!")
+elif find_manual == 1:
+   print("You find a pilot manual in one of the compartments. It has both human and alien text. You read it and learn how to fly!")
+   print("You start up the engine and take off. You get the hang of it and go straight for a while, but then come to a fork in the asteroid belt.")
+else:
+   sys.exit("THAT IS NOT AN OPTION YOU STINKY STUPID WORM")
+direction = int(input("There are 3 directions you can go. 1. Left,  2. keep going straight or 3. right"))
+if direction == 2:
+   sys.exit("You go straight for a long time and run out of fuel. You're stuck!")
+elif direction == 1:
+   print("You take the left path and see a group of planets up ahead. You recognize it as earth! You land the ship.")
+elif direction ==3:
+   #Grace's code will start here
+   print("You take the right path.")
+else:
+   sys.exit("THAT IS NOT AN OPTION YOU STINKY STUPID WORM")
+
+
+print("You have successfully landed on earth! You now have to find Jeffery, the alien who replaced you and sent you to Smorgle!")
+Elon_Musk = int(input("You find out that Elon Musk has kidnapped Jeffery for research! You can now either 1. Threaten him or 2. throw a rage fit"))
+if Elon_Musk == 1:
+   print("You hire Jojo Siwa to sing Karma every day to Elon and cause him a mental breakdown!")
+   mental_breakdown = "None"
+elif Elon_Musk == 2:
+   print("You blow up the empire state building in a fit of rage!")
+   empire_building = "None"
+else:
+   sys.exit("THAT IS NOT AN OPTION YOU STINKY STUPID WORM")
+
+
+print("What a bold choice!")
+if mental_breakdown == "None":
+   break_in= int(input("You sneak in to steal Jefferey! You can 1. sneak in through his window or 2. walk through the front door."))
+elif empire_building == "None":
+   Hire_kidnapper = int(input("You need to hire some one to get Jeffery for you. Your options are 1. Utah moms or 2. Taylor Swift's cats."))
+
+
+while break_in == 1:
+   office= int(input("You find Elon's office. Jeffery is there locked in a cage! You can't find the key. Do you want to 1. try to pry open the bars or 2. look around for an item? "))
+   if office == 1:
+       sys.exit("You try to pry open the bars and an alarm goes off! The police come and arrest you for theft!")
+   elif office == 2:
+       inspect= int(input("You see 1. a stack of boxes in the corner, 2. a filing cabnet, and 3. a desk. Which would you like to inspect first?"))
+       print("Great choice!")
+   if inspect == 1:
+       print("You look through the boxes. They are mostly empty, except for packaging and a screwdriver.")
+       inventory += "screwdriver"
+       print("screwdriver has been added to your inventory.")
+   elif inspect == 2:
+       print("You walk over to the filing cabinet and pull one of the drawers out. Inside are lots of bank statements, tied to different businenss that Elon is involved with. They look like fraud. You decide to keep them.")
+       inventory += "bank statements"
+   elif inspect == 3:
+       print("You look through his desk. You find nothing but a piece of paper that smells strangely of lemons.")
+       inventory += "lemon scented paper"
+   break_in -=1
+
+
+while break_in == 2:
+   print("You walk through the front door and find Elon's youngest kid standing there. He caught you!")
+   kid= int(input("You can either 1. give him candy so he won't tell his dad or 2. tell him you need his help catching an alien"))
+if break_in == 0:
+   sys.exit("You have completed the game! Congratulations!")
+else:
+   sys.exit("THAT IS NOT AN OPTION YOU STINKY STUPID WORM")
+
+
+
